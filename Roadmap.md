@@ -40,9 +40,9 @@ Here you can find planned features as well as a roadmap for how those features a
 | Goal | Issue           | Status | Notes |
 | ------------- |:-------------:|:-----:|:----|
 | ECS implementation | N/A | 95% ✔️ | Done; tested; in refactor stage |
-| Observer System | N/A | 10% 〽️ |
-| Scripting Engine | N/A | 0% 📚 |
-| WebSocket Server | N/A | 50% ⭕️ |
+| Observer System | N/A | 10% 〽️ | Going smoothly |
+| Scripting Engine | N/A | 0% 📚 | Working out specifics |
+| WebSocket Server | N/A | 50% ⭕️ | Have one; needs updating |
 | JSON Serialization | N/A | 0% 🅿️ |
 | API Starter | N/A | 0% 🅿️ |
 | Authentication System | N/A | 90% 〽️ |
