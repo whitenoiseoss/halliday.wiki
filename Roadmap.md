@@ -41,7 +41,7 @@ Here you can find planned features as well as a roadmap for how those features a
 | ------------- |:-------------:|:-----:|:----|
 | ECS implementation | N/A | 95% ✔️ | Done; tested; in refactor stage |
 | Observer System | N/A | 10% 〽️ | Going smoothly |
-| Scripting Engine | N/A | 0% 📚 | Working out specifics |
+| Scripting Engine | N/A | 5% 📚 | Working out specifics |
 | WebSocket Server | N/A | 50% ⭕️ | Have one; needs updating |
 | JSON Serialization | N/A | 0% 🅿️ |
 | API Starter | N/A | 0% 🅿️ |
