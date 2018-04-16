@@ -45,5 +45,5 @@ Here you can find planned features as well as a roadmap for how those features a
 | WebSocket Server | N/A | 50% ⭕️ | Have one; needs updating |
 | JSON Serialization | N/A | 0% 🅿️ |
 | API Starter | N/A | 0% 🅿️ |
-| Authentication System | N/A | 90% 〽️ |
+| Authentication System | N/A | 90% 〽️ | Looking good |
 | Development Goals | N/A | 0% 🅿️ |
