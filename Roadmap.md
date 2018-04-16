@@ -5,8 +5,8 @@ Here you can find planned features as well as a roadmap for how those features a
 1. [Planned Features][1]
 2. [Roadmap][2]
 
-[1]https://github.com/whitenoiseoss/halliday/wiki/Roadmap#planned-features
-[2]https://github.com/whitenoiseoss/halliday/wiki/Roadmap#roadmap
+[1]: https://github.com/whitenoiseoss/halliday/wiki/Roadmap#planned-features
+[2]: https://github.com/whitenoiseoss/halliday/wiki/Roadmap#roadmap
 
 ## Planned Features
 
