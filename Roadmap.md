@@ -1,4 +1,4 @@
-# Halliday Engine Roadmap
+# `halliday` Roadmap
 Here you can find planned features as well as a roadmap for how those features are coming along. Releases happen in publishes, with Publish 1 being synonymous with MVP, and Publish 2 containing the next group of high priority changes/fixes, and so on. 
 
 ## Table of Contents
