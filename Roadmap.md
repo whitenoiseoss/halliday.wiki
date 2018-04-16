@@ -2,12 +2,12 @@
 Here you can find planned features as well as a roadmap for how those features are coming along. Releases happen in publishes, with Publish 1 being synonymous with MVP, and Publish 2 containing the next group of high priority changes/fixes, and so on.
 
 **Key:**
-1. ✔️ Complete/Good standing
-2. 〽️ In progress/started
-3. ❌ Cancelled/removed
-4. ⭕️ Troubleshooting
-5. 📚 Researching
-6. 🅿️ Parked/Blocked
+ - ✔️ Complete/Good standing
+ - 〽️ In progress/started
+ - ❌ Cancelled/removed
+ - ⭕️ Troubleshooting
+ - 📚 Researching
+ - 🅿️ Parked/Blocked
 
 ## Table of Contents
 1. [Core Features][1]
