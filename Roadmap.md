@@ -21,7 +21,7 @@ Here you can find planned features as well as a roadmap for how those features a
 ## Core Features
  - [x] Robust and flexible [ECS][4] implementation
  - [ ] Observer (Pub/Sub) implementation for Events
- - [ ] Lua scripting engine / scriptable core
+ - [x] JavaScript scripting engine / scriptable core
  - [ ] WebSocket server and JSON serialization
  - [ ] Starter for your own [Goji][5] API
  - [ ] Full, stateless authentication system for API
@@ -39,9 +39,9 @@ Here you can find planned features as well as a roadmap for how those features a
 ### Publish 1 (10 April 2018 - 10 October 2018)
 | Goal | Issue           | Status | Notes |
 | ------------- |:-------------:|:-----:|:----|
-| ECS implementation | N/A | 95% ✔️ | Done; tested; in refactor stage |
+| ECS implementation | N/A | 95% :heavy_check_mark: | Done; tested; in refactor stage |
 | Observer System | N/A | 10% 〽️ | Going smoothly |
-| Scripting Engine | N/A | 5% 📚 | Working out specifics |
+| Scripting Engine | N/A | 75% :heavy_check_mark: | Engine in place; need to code safety around it |
 | WebSocket Server | N/A | 50% ⭕️ | Have one; needs updating |
 | JSON Serialization | N/A | 0% 🅿️ |
 | API Starter | N/A | 0% 🅿️ |
