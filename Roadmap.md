@@ -39,11 +39,11 @@ Here you can find planned features as well as a roadmap for how those features a
 ### Publish 1 (10 April 2018 - 10 October 2018)
 | Goal | Issue           | Status | Notes |
 | ------------- |:-------------:|:-----:|:----|
-| ECS implementation | N/A | 95% :heavy_check_mark: | Done; tested; in refactor stage |
-| Observer System | N/A | 10% 〽️ | Going smoothly |
-| Scripting Engine | N/A | 75% :heavy_check_mark: | Engine in place; need to code safety around it |
-| WebSocket Server | N/A | 50% ⭕️ | Have one; needs updating |
+| ECS implementation | [Issue](https://github.com/whitenoiseoss/halliday/issues/1) | 95% :heavy_check_mark: | Done; tested; in refactor stage |
+| Observer System | [Issue](https://github.com/whitenoiseoss/halliday/issues/2) | 10% 〽️ | Going smoothly |
+| Scripting Engine | [Issue](https://github.com/whitenoiseoss/halliday/issues/3) | 75% :heavy_check_mark: | Engine in place; need to code safety around it |
+| WebSocket Server | [Issue](https://github.com/whitenoiseoss/halliday/issues/4) | 50% ⭕️ | Have one; needs updating |
 | JSON Serialization | N/A | 0% 🅿️ |
 | API Starter | N/A | 0% 🅿️ |
-| Authentication System | N/A | 90% 〽️ | Looking good |
+| Authentication System | [Issue](https://github.com/whitenoiseoss/halliday/issues/5) | 90% 〽️ | Looking good |
 | Development Goals | N/A | 0% 🅿️ |
