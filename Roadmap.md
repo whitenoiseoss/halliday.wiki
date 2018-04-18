@@ -10,7 +10,7 @@ Here you can find planned features as well as a roadmap for how those features a
  - 🅿️ Parked/Blocked
 
 # Publish 1
-Check out the [Publish 1 Tasks](https://github.com/whitenoiseoss/halliday/projects/1) board for a more detailed look at the progress.
+Check out the [Publish 1 Tasks](https://github.com/whitenoiseoss/halliday/projects/1) board for a more detailed look at the progress. Or, follow the links in the roadmap below to the individual issues.
 
 ## Table of Contents
 1. [Core Features][1]
