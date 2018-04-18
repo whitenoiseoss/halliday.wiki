@@ -39,7 +39,7 @@ Here you can find planned features as well as a roadmap for how those features a
 ### Publish 1 (10 April 2018 - 10 October 2018)
 | Goal | Issue           | Status | Notes |
 | ------------- |:-------------:|:-----:|:----|
-| ECS implementation | [Issue](https://github.com/whitenoiseoss/halliday/issues/1) | 95% :heavy_check_mark: | Done; tested; in refactor stage |
+| ECS implementation | [Issue](https://github.com/whitenoiseoss/halliday/issues/1) | 95% :heavy_check_mark: | Done; tested; in enhancements stage |
 | Observer System | [Issue](https://github.com/whitenoiseoss/halliday/issues/2) | 10% 〽️ | Going smoothly |
 | Scripting Engine | [Issue](https://github.com/whitenoiseoss/halliday/issues/3) | 75% :heavy_check_mark: | Engine in place; need to code safety around it |
 | WebSocket Server | [Issue](https://github.com/whitenoiseoss/halliday/issues/4) | 50% ⭕️ | Have one; needs updating |
